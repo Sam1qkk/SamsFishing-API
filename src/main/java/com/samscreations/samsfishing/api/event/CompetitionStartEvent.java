@@ -18,7 +18,7 @@ public final class CompetitionStartEvent extends Event {
         this.minutes = minutes;
     }
 
-    /** Its id in competitions.yml. */
+    /** Its id in gameplay/competitions.yml. */
     public String getId() {
         return id;
     }
